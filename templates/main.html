@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Главная страница
+{% endblock %}
+
+{% block content %}
+
+<main>
+    <div class="main-inner">
+        <div>
+            <h1 class="main-inner_about">Cube Pro</h1>
+
+            <p>Лучшие скоростные кубики<br> Доступная цена<br> Различные головоломки
+            </p>
+
+            <div class="main-inner_button">
+                <a href="#">Заказать сейчас</a>
+            </div>
+        </div>
+
+        <div>
+            <img src="{{ url_for('static', filename='images/intro-cube.png') }}" alt="" width="400px", height="400px">
+        </div>
+    </div>
+</main>
+
+
+<selection class="garant">
+    <div class="why-us">Почему стоит выбирать нас?</div>
+    <div class="garant-inner">
+        <div class="achivment">
+            <div class="num">14</div>
+            <div>лет работы</div>
+        </div>
+        <div class="achivment">
+            <div class="num">200.000 +</div>
+            <div>выполненых заказов</div>
+        </div>
+        <div class="achivment">
+            <div class="num">500 +</div>
+            <div>проведенных конкурсов</div>
+        </div>
+    </div>
+</selection>
+
+{% endblock %}

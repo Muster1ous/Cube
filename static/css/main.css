@@ -1,0 +1,110 @@
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    font-size: 16;
+    font-weight: 400;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    margin: 0 300px;
+}
+
+
+/* HEADER */
+
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #fff;
+}
+
+
+/* MAIN */
+
+main {
+    margin-top: 150px;
+}
+
+.main-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 24px;
+}
+
+.main-inner p {
+    margin: 18px 0px 58px 0px;
+}
+
+.main-inner_about {
+    margin-bottom: 16px;
+    font-size: 64px;
+}
+
+.main-inner_button a {
+    text-decoration: none;
+    color: white;
+    background-color: rgb(0, 105, 0);
+    padding: 10px 6px;
+    border-radius: 6px;
+}
+
+
+
+/* GARANT */
+
+.why-us {
+    font-size: 54px;
+    
+}
+
+.garant-inner {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.achivment {
+    display: block;
+    justify-items: center;
+    font-size: 22px;
+}
+
+.num {
+    color: brown;
+    font-size: 50px;
+}
+
+/* content */
+
+.content {
+    max-width: 150vh;
+    margin: 0 auto;
+    padding: 40px 20px;
+
+    flex: 1 1 auto;
+}
+
+/* page */
+
+.page {
+    flex-direction: column;
+    min-height: 100vh;
+}
